@@ -1,0 +1,7 @@
+# Python 3.12. Frozen model compatibility depends on scikit-learn.
+numpy==2.5.1
+scipy==1.18.0
+pandas==3.0.5
+joblib==1.5.3
+scikit-learn==1.9.0
+pyarrow==25.0.0

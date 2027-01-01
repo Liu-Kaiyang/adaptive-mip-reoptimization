@@ -1,0 +1,16 @@
+family,size,idx
+setcover,hard,1
+setcover,hard,2
+setcover,hard,3
+setcover,hard,4
+setcover,hard,5
+auction,hard,2
+auction,hard,3
+auction,hard,4
+auction,hard,5
+auction,hard,6
+facility,hard,1
+facility,hard,2
+facility,hard,3
+facility,hard,4
+facility,hard,5

@@ -1,0 +1,11 @@
+name: adaptive-mip
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - scip=10.0.3
+  - pyscipopt=6.2.1
+  - ecole=0.8.2
+  - pip
+  - pip:
+      - -r requirements.txt
